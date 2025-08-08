@@ -1,0 +1,20 @@
+1. I use hashing as the structure in the extension and the reasons are: 
+
+   1.1 Properties of hashing
+   1.1.1 Complexity
+        1.1.1.1 Hashing - O(1) : It provides nearly constant speed of inserting and searching.
+        1.1.1.2 t27 : - O(k) : it depends on the length of the inputs
+   1.1.2 Hashing comsume less memory uasge which reduces the memory resource when implementing large-scale database.
+   
+   1.2 Funs from testing implementation speed
+   1.2.1 Inserting
+   1.2.3 Searching
+
+2. Comparision test decription
+   2.1 Speed of insearting : insert english_65197.txt to t27 and hashing
+   2.2 Memory uasge : insert english_65197.txt to t27 and hashing
+   2.3 Speed of searching : search p-and-p-words.txt to t27 and hashing
+   2.4 Results : 
+       2.4.1 : t27     | Insearting : 0.158198 | Searching : 0.053582 | Memory uasge : 75288665
+       2.4.2 : Hashing | Insearting : 0.031488 | Searching : 0.023545 | Memory uasge : 521576
+
